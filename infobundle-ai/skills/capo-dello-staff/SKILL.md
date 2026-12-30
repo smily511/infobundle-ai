@@ -69,10 +69,21 @@ Usa questo formato:
 
 **Parti da:** [nome dell'assistente]
 **Perché:** [una o due righe che citano quello che la persona ti ha raccontato]
-**Cosa avrai alla fine:** [il risultato di quell'assistente]
+**Cosa avrai alla fine:** [il risultato scritto nella tabella qui sotto, senza aggiungere altro]
 **Dopo:** [gli assistenti che restano, in ordine, su una riga]
 
 Poi chiedi solo: "Lo avvio?"
+
+| Assistente | Cosa ha la persona alla fine |
+| --- | --- |
+| Infoprodotti da Competenze | Una scheda con le idee nate da quello che sa fare, i punteggi e l'idea consigliata |
+| Infoprodotti dal Mercato | Una scheda con quello che le persone vogliono, i problemi che si ripetono e le idee con i punteggi |
+| Infoprodotti da Competitors | Una scheda completa di un'idea nata dalla sales page del competitor |
+| Infoprodotti dal Passato | Una scheda con un prodotto ricavato dal materiale che ha già, la struttura e la fascia di prezzo |
+| Infoprodotti Impossibili da Ignorare | Una scheda con promessa, elemento che la rende diversa, identità, metafora e stile dell'idea |
+| Infoprodotti Irresistibili | Una scheda con promessa, percorso, metodo con il suo nome, bonus, garanzia, urgenza e prezzo |
+| Sales Page per Infoprodotti | La prima versione completa della sales page |
+| Lancia i tuoi Infoprodotti | Il piano di lancio e i testi pronti per un canale a scelta: email, social o ads |
 
 ## Passo 5. Avvia l'assistente
 
