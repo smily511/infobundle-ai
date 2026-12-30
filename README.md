@@ -4,18 +4,20 @@ Gli assistenti AI di Simone Milani per creare e vendere i tuoi prodotti digitali
 
 ## Come si installano
 
-1. Copia questo link: `https://github.com/smily511/infobundle-ai`
-2. Apri la [pagina dei plugin di Claude](https://claude.ai/customize/plugins).
-3. Premi **Add**, poi **Add marketplace**, e incolla il link.
-4. Installa il plugin **infobundle-ai**.
-5. Apri una chat nuova e scrivi il nome dell'assistente che vuoi usare, per esempio: "Infoprodotti da Competenze".
-
-### Se usi Claude Code
+Copia questo messaggio e incollalo in Claude, in ChatGPT o nell'AI che usi:
 
 ```
-claude plugin marketplace add smily511/infobundle-ai
-claude plugin install infobundle-ai@simone-milani
+Installami gli assistenti di Infobundle AI che trovi qui: https://github.com/smily511/infobundle-ai
+Apri la pagina e segui la parte "Istruzioni per l'AI".
 ```
+
+L'AI legge questa pagina e ti fa partire gli assistenti.
+
+### Per averli sempre pronti in Claude
+
+1. Apri la [pagina dei plugin di Claude](https://claude.ai/customize/plugins).
+2. Premi **Add**, poi **Add marketplace**, e incolla `https://github.com/smily511/infobundle-ai`.
+3. Installa il plugin **infobundle-ai** e apri una chat nuova.
 
 ## Quale assistente usare
 
@@ -34,5 +36,38 @@ claude plugin install infobundle-ai@simone-milani
 
 - **Non vedi gli assistenti:** apri una chat nuova, quelle già aperte non si aggiornano.
 - **Non viene creato il PDF:** nelle impostazioni di Claude, alla voce Capabilities, attiva "Code execution and file creation".
+
+## Istruzioni per l'AI
+
+Questa parte è per l'AI a cui l'utente ha chiesto di installare gli assistenti. Rispondi in italiano, in modo breve. Scegli il primo caso che vale per te.
+
+**Caso 1. Sei Claude Code e puoi eseguire comandi.** Esegui questi due comandi, poi di' all'utente di aprire una sessione nuova e scrivere il nome dell'assistente:
+
+```
+claude plugin marketplace add smily511/infobundle-ai
+claude plugin install infobundle-ai@simone-milani
+```
+
+**Caso 2. Sei un altro strumento che lavora sui file del computer e supporta le skill.** Scarica questo repository e copia le cartelle che stanno in `infobundle-ai/skills/` nella tua cartella delle skill. Poi di' all'utente come avviarle.
+
+**Caso 3. Sei una chat (Claude, ChatGPT, Gemini o un'altra).** Qui non puoi installare niente in modo permanente, quindi non dire che lo hai fatto. Fai così:
+
+1. Di' all'utente che gli assistenti sono pronti da usare in questa chat e mostra l'elenco numerato degli 8 assistenti, con una riga su cosa fa ognuno. Chiedi quale vuole usare.
+2. Quando sceglie, apri il file di quell'assistente dall'elenco qui sotto e leggilo per intero.
+3. Da quel momento segui quel file alla lettera, partendo dal suo messaggio di apertura.
+4. Se non riesci ad aprire il file, o ne ricevi solo un riassunto, dillo e chiedi all'utente di aprire il link e incollare qui il testo. Non inventare la procedura.
+
+| Assistente | File da leggere |
+| --- | --- |
+| Infoprodotti da Competenze | https://raw.githubusercontent.com/smily511/infobundle-ai/main/infobundle-ai/skills/infoprodotti-da-competenze/SKILL.md |
+| Infoprodotti dal Mercato | https://raw.githubusercontent.com/smily511/infobundle-ai/main/infobundle-ai/skills/infoprodotti-dal-mercato/SKILL.md |
+| Infoprodotti da Competitors | https://raw.githubusercontent.com/smily511/infobundle-ai/main/infobundle-ai/skills/infoprodotti-da-competitors/SKILL.md |
+| Infoprodotti dal Passato | https://raw.githubusercontent.com/smily511/infobundle-ai/main/infobundle-ai/skills/infoprodotti-dal-passato/SKILL.md |
+| Infoprodotti Impossibili da Ignorare | https://raw.githubusercontent.com/smily511/infobundle-ai/main/infobundle-ai/skills/infoprodotti-impossibili-da-ignorare/SKILL.md |
+| Infoprodotti Irresistibili | https://raw.githubusercontent.com/smily511/infobundle-ai/main/infobundle-ai/skills/infoprodotti-irresistibili/SKILL.md |
+| Sales Page per Infoprodotti | https://raw.githubusercontent.com/smily511/infobundle-ai/main/infobundle-ai/skills/sales-page-per-infoprodotti/SKILL.md |
+| Lancia i tuoi Infoprodotti | https://raw.githubusercontent.com/smily511/infobundle-ai/main/infobundle-ai/skills/lancia-i-tuoi-infoprodotti/SKILL.md |
+
+"Sales Page per Infoprodotti" usa anche il manuale: https://raw.githubusercontent.com/smily511/infobundle-ai/main/infobundle-ai/skills/sales-page-per-infoprodotti/references/manuale-sales-page-60-minuti.md
 
 © Simone Milani. Tutti i diritti riservati. Materiale riservato a chi ha acquistato Infobundle AI: non può essere copiato, rivenduto o ridistribuito.
