@@ -1,0 +1,8 @@
+{
+  "name": "simone-milani",
+  "description": "I plugin di Simone Milani per creare e vendere prodotti digitali.",
+  "owner": { "name": "Simone Milani" },
+  "plugins": [
+    { "name": "infobundle-ai", "source": "./infobundle-ai", "description": "Gli assistenti AI di Infobundle AI in un'unica installazione." }
+  ]
+}
